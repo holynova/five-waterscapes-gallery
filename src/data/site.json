@@ -1,0 +1,33 @@
+{
+  "title": "一水五景",
+  "description": "古意水岸、飞鹤与留白组成的竖幅山水图集。",
+  "language": "zh-CN",
+  "features": {
+    "download": true,
+    "share": true
+  },
+  "layout": {
+    "mode": "grid",
+    "batchSize": 24,
+    "maxOutputBytes": 50000000,
+    "thumbWidths": [
+      480,
+      768
+    ],
+    "detailWidths": [
+      960,
+      1440,
+      1920,
+      2560
+    ],
+    "quality": {
+      "avif": 55,
+      "webp": 78,
+      "jpeg": 84
+    }
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "umami"
+  }
+}

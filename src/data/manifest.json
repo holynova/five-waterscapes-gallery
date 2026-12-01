@@ -1,0 +1,1370 @@
+{
+  "version": 1,
+  "generatedBy": "image-gallery-template",
+  "processingSignature": "{\"pipeline\":1,\"widths\":{\"thumb\":[480,768],\"detail\":[960,1440,1920,2560]},\"quality\":{\"avif\":55,\"webp\":78,\"jpeg\":84}}",
+  "collections": [
+    "works"
+  ],
+  "images": [
+    {
+      "id": "image-01-松涧渡鹤",
+      "slug": "01-松涧渡鹤",
+      "source": "01-松涧渡鹤.png",
+      "sourceHash": "9e23ee16be0b4d82eda74e6c46b6d91ff047cdf60ab34c3bcf5d0f2dfb6a0c12",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：松涧渡鹤",
+      "caption": "松涧渡鹤",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgEAAwX/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAfPpRlYMTOgSHOlrBE2T/8QAGhAAAgIDAAAAAAAAAAAAAAAAAAERIBAhMf/aAAgBAQABBQLdeuREHCdUah4aw6f/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAZEAACAwEAAAAAAAAAAAAAAAARIAEiMDH/2gAIAQEABj8CWsKAvcf/xAAeEAACAgICAwAAAAAAAAAAAAAAAREhMXFRYRBBgf/aAAgBAQABPyFJpaVIVqRWYwfaGs1CQr2dB8C+kkNzIhqRrwqJSNmjgFBRCQ1Z7P/aAAwDAQACAAMAAAAQZrlRmp//xAAXEQADAQAAAAAAAAAAAAAAAAAAASAh/9oACAEDAQE/EBaOP//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8QX//EAB4QAQACAwEAAwEAAAAAAAAAAAEAESExUUEQYcFx/9oACAEBAAE/EDLQbWNuIfUXi67Es0/SaaaNzWoNZrVXlD1iNtTwiK5vJe4KWgeXiWCW0UnSNEAcn0zbEoZw+/cd1acueygSu0NPJXVfyLS2vuITlb8ZogEQytQPyAMDF/D/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-松涧渡鹤/thumb-480.avif",
+              "format": "avif",
+              "bytes": 29574
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-松涧渡鹤/thumb-768.avif",
+              "format": "avif",
+              "bytes": 79611
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 151022
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-松涧渡鹤/thumb-480.webp",
+              "format": "webp",
+              "bytes": 36424
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-松涧渡鹤/thumb-768.webp",
+              "format": "webp",
+              "bytes": 102386
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 202266
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/01-松涧渡鹤/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 46656
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/01-松涧渡鹤/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 126807
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 261383
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-松涧渡鹤/detail-960.avif",
+              "format": "avif",
+              "bytes": 121396
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/detail-1086.avif",
+              "format": "avif",
+              "bytes": 151022
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-松涧渡鹤/detail-960.webp",
+              "format": "webp",
+              "bytes": 158418
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/detail-1086.webp",
+              "format": "webp",
+              "bytes": 202266
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/01-松涧渡鹤/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 203131
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/01-松涧渡鹤/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 261383
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-02-秋汀回首",
+      "slug": "02-秋汀回首",
+      "source": "02-秋汀回首.png",
+      "sourceHash": "6993d0171af9a3f14d7455a890791b1727b135b7888a2d7691c2c91639970434",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：秋汀回首",
+      "caption": "秋汀回首",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgAD/9oADAMBAAIQAxAAAAHhw2c2FCpA2SmbFQNGFSeyv//EABoQAAICAwAAAAAAAAAAAAAAAAERECAAAjH/2gAIAQEAAQUCQWAOgqJHdwHKVf/EABYRAQEBAAAAAAAAAAAAAAAAAAEAEP/aAAgBAwEBPwGMML//xAAVEQEBAAAAAAAAAAAAAAAAAAAQAf/aAAgBAgEBPwFr/8QAGRAAAgMBAAAAAAAAAAAAAAAAATEQETAh/9oACAEBAAY/An2HrYRx/8QAHRAAAQUAAwEAAAAAAAAAAAAAAQAQESFBIDFhcf/aAAgBAQABPyEEy9awQwgPjhd9IRiPDSCoEqIOxCARobGmV//aAAwDAQACAAMAAAAQLSuFCq//xAAZEQADAAMAAAAAAAAAAAAAAAAAAREQIUH/2gAIAQMBAT8QbEuF6TZB/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAREP/aAAgBAgEBPxAlzrZv/8QAHBABAAIDAQEBAAAAAAAAAAAAAQARITFBUXGB/9oACAEBAAE/EEyg3WggNxA0R7LUKsdPI71UAOXcBAq6fIHr+9iBplDqEFFjliWgtxUQwWCKHYS5Za8YlfJtjUsD2PWtu0ORyQCTcslW1Z//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-秋汀回首/thumb-480.avif",
+              "format": "avif",
+              "bytes": 27770
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-秋汀回首/thumb-768.avif",
+              "format": "avif",
+              "bytes": 73267
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 142046
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-秋汀回首/thumb-480.webp",
+              "format": "webp",
+              "bytes": 33070
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-秋汀回首/thumb-768.webp",
+              "format": "webp",
+              "bytes": 90686
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 174342
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/02-秋汀回首/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 45760
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/02-秋汀回首/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 122697
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 246631
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-秋汀回首/detail-960.avif",
+              "format": "avif",
+              "bytes": 112996
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/detail-1086.avif",
+              "format": "avif",
+              "bytes": 142046
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-秋汀回首/detail-960.webp",
+              "format": "webp",
+              "bytes": 138332
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/detail-1086.webp",
+              "format": "webp",
+              "bytes": 174342
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/02-秋汀回首/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 193490
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/02-秋汀回首/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 246631
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-03-荷影听鱼",
+      "slug": "03-荷影听鱼",
+      "source": "03-荷影听鱼.png",
+      "sourceHash": "aa040a0f29285740601ee829d706aa5a7445e9cee51244d15fda4cd5a6e04171",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：荷影听鱼",
+      "caption": "荷影听鱼",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQMCAAT/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/2gAMAwEAAhADEAAAAfHzmNMSpvKkhE2lMjNCcn//xAAZEAACAwEAAAAAAAAAAAAAAAAAARARIDH/2gAIAQEAAQUCGhuLGx9h4qKysf/EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABYRAAMAAAAAAAAAAAAAAAAAAAEQIP/aAAgBAgEBPwFCP//EABQQAQAAAAAAAAAAAAAAAAAAAED/2gAIAQEABj8CR//EABsQAAMAAwEBAAAAAAAAAAAAAAABERAhMWEg/9oACAEBAAE/IUnTYUcwvIhdY1pYk2TdZaTWxssI8XpaaLfiun//2gAMAwEAAgADAAAAEKJSCVMP/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQAQIf/aAAgBAwEBPxDkyY5//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERIRD/2gAIAQIBAT8Q2iGGybz/xAAdEAADAAIDAQEAAAAAAAAAAAAAAREhQTFRYRCB/9oACAEBAAE/ELBD3MQdkOLv5SqG5ljG0fSFZj9J7RKjZxFr5bEI3q3vo5hY7OpzsY1W54JZr2OVvRacSRDbZlWxcT1kw/h//9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-荷影听鱼/thumb-480.avif",
+              "format": "avif",
+              "bytes": 21904
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-荷影听鱼/thumb-768.avif",
+              "format": "avif",
+              "bytes": 61491
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 125147
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-荷影听鱼/thumb-480.webp",
+              "format": "webp",
+              "bytes": 24138
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-荷影听鱼/thumb-768.webp",
+              "format": "webp",
+              "bytes": 72176
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 147784
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/03-荷影听鱼/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 36043
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/03-荷影听鱼/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 101021
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 211846
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-荷影听鱼/detail-960.avif",
+              "format": "avif",
+              "bytes": 98313
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/detail-1086.avif",
+              "format": "avif",
+              "bytes": 125147
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-荷影听鱼/detail-960.webp",
+              "format": "webp",
+              "bytes": 114028
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/detail-1086.webp",
+              "format": "webp",
+              "bytes": 147784
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/03-荷影听鱼/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 163833
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/03-荷影听鱼/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 211846
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-04-夜汐归舟",
+      "slug": "04-夜汐归舟",
+      "source": "04-夜汐归舟.png",
+      "sourceHash": "362fd4c1263b8c686667a1b952a3690dcb0fdf65b1bddc8d3b543b1e3ed09fc6",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：夜汐归舟",
+      "caption": "夜汐归舟",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAHl21NjWV3ZuAT1JaMzIDFbUk//xAAdEAABAwUBAAAAAAAAAAAAAAABAAIRECAhMDFB/9oACAEBAAEFAk0SvTmrJC5YHTt//8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAwEBPwFf/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAGBAAAgMAAAAAAAAAAAAAAAAAATAQITH/2gAIAQEABj8CjE2W/wD/xAAeEAACAQQDAQAAAAAAAAAAAAAAAREQIDFhIUFxUf/aAAgBAQABPyEmYPR6RHs3qino5H30aSQ81TawKjJO7FehH//aAAwDAQACAAMAAAAQhJbxyD//xAAXEQADAQAAAAAAAAAAAAAAAAAAAREQ/9oACAEDAQE/EKLE5kP/xAAXEQEBAQEAAAAAAAAAAAAAAAABEAAR/9oACAECAQE/EHMTt//EAB0QAQACAgMBAQAAAAAAAAAAAAEAESExEEFhcZH/2gAIAQEAAT8QC9QK7KfkVpdDULgWnuBUL0RFzb8gLJFitiHRvswlystVN33MMg704INGQ+xY5PYVWpUrPAan/9k=",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-夜汐归舟/thumb-480.avif",
+              "format": "avif",
+              "bytes": 16711
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-夜汐归舟/thumb-768.avif",
+              "format": "avif",
+              "bytes": 49243
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 110129
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-夜汐归舟/thumb-480.webp",
+              "format": "webp",
+              "bytes": 19764
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-夜汐归舟/thumb-768.webp",
+              "format": "webp",
+              "bytes": 61898
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 134024
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/04-夜汐归舟/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 31404
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/04-夜汐归舟/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 88785
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 193088
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-夜汐归舟/detail-960.avif",
+              "format": "avif",
+              "bytes": 83694
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/detail-1086.avif",
+              "format": "avif",
+              "bytes": 110129
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-夜汐归舟/detail-960.webp",
+              "format": "webp",
+              "bytes": 101620
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/detail-1086.webp",
+              "format": "webp",
+              "bytes": 134024
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/04-夜汐归舟/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 147742
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/04-夜汐归舟/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 193088
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-05-梅岸初雪",
+      "slug": "05-梅岸初雪",
+      "source": "05-梅岸初雪.png",
+      "sourceHash": "ed7b4bad554a7a956f649f7dec9725bde64f99afb6a2193cd6525f520e83121b",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：梅岸初雪",
+      "caption": "梅岸初雪",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAArACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIDAAT/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQD/2gAMAwEAAhADEAAAAYSbSJgtLCk9itNr2SowXEOyKP8A/8QAHRAAAgMAAgMAAAAAAAAAAAAAAREAAhASICExQv/aAAgBAQABBQJ9XyhGPG8tXAHPCctVwhZUT7Puf//EABYRAQEBAAAAAAAAAAAAAAAAAAARIP/aAAgBAwEBPwHER//EABYRAAMAAAAAAAAAAAAAAAAAAAARIP/aAAgBAgEBPwGWf//EABoQAAEFAQAAAAAAAAAAAAAAACABEBEhIjD/2gAIAQEABj8CHS9KCH//xAAeEAEAAgIDAQEBAAAAAAAAAAABABExQRAhcWFRgf/aAAgBAQABPyGiVh+bi1gf7Lm5pb7j+J5EHCewvmoA6xwAdXxvIE0blExfst3WIqYeQrr5NNIC3Uqf/9oADAMBAAIAAwAAABAAflSl3//EABgRAAMBAQAAAAAAAAAAAAAAAAABERBB/9oACAEDAQE/EG7jJ0dY/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAEREEH/2gAIAQIBAT8QRBQvBOY//8QAHBABAAIDAQEBAAAAAAAAAAAAAQARITFRQWFx/9oACAEBAAE/EDE7zA8fFedhAqhdvXyFttQVpeIOCUUZzf5BVKN4SkNQv8dmbEsmai3olULSviFjL1m9E1KR1NkBvrKCAt9wdVPtKgoQHwi8NcmDmE2FjaXjgchU1h7EW4n/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-梅岸初雪/thumb-480.avif",
+              "format": "avif",
+              "bytes": 22175
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-梅岸初雪/thumb-768.avif",
+              "format": "avif",
+              "bytes": 56342
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/thumb-1086.avif",
+              "format": "avif",
+              "bytes": 113760
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-梅岸初雪/thumb-480.webp",
+              "format": "webp",
+              "bytes": 25552
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-梅岸初雪/thumb-768.webp",
+              "format": "webp",
+              "bytes": 66566
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/thumb-1086.webp",
+              "format": "webp",
+              "bytes": 125878
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 640,
+              "src": "/media/05-梅岸初雪/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 39910
+            },
+            {
+              "width": 768,
+              "height": 1024,
+              "src": "/media/05-梅岸初雪/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 101293
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/thumb-1086.jpg",
+              "format": "jpeg",
+              "bytes": 202735
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-梅岸初雪/detail-960.avif",
+              "format": "avif",
+              "bytes": 88482
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/detail-1086.avif",
+              "format": "avif",
+              "bytes": 113760
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-梅岸初雪/detail-960.webp",
+              "format": "webp",
+              "bytes": 99446
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/detail-1086.webp",
+              "format": "webp",
+              "bytes": 125878
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1280,
+              "src": "/media/05-梅岸初雪/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 158974
+            },
+            {
+              "width": 1086,
+              "height": 1448,
+              "src": "/media/05-梅岸初雪/detail-1086.jpg",
+              "format": "jpeg",
+              "bytes": 202735
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-06-空山月渡",
+      "slug": "06-空山月渡",
+      "source": "06-空山月渡.png",
+      "sourceHash": "afab0d77f9e7c79a791319f8894f777bce1ee8a5d479e036edd8ba6f7a2fd4fe",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：空山月渡",
+      "caption": "空山月渡",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAeUW8wb0ctMovC0hsyWkxP/EABsQAAMBAAMBAAAAAAAAAAAAAAABERACEiEy/9oACAEBAAEFAiCRyS7CJvpS3WvNXySF3//EABYRAAMAAAAAAAAAAAAAAAAAAAEQIP/aAAgBAwEBPwGCv//EABYRAAMAAAAAAAAAAAAAAAAAAAEQIP/aAAgBAgEBPwGAv//EABkQAAEFAAAAAAAAAAAAAAAAAAAQISIxQP/aAAgBAQAGPwJHI1l//8QAHRAAAwEAAgMBAAAAAAAAAAAAAAEhETFBUWFxgf/aAAgBAQABPyF78NF/AWpvkJLa6JvdFiDQq5D2xmEvY2YakFzTkIxfpEMahj6B0Jzk5P/aAAwDAQACAAMAAAAQM51Rth//xAAXEQEBAQEAAAAAAAAAAAAAAAAAARAx/9oACAEDAQE/EKi5Dr//xAAXEQADAQAAAAAAAAAAAAAAAAAAARAh/9oACAECAQE/EBi2NP/EABwQAQADAAMBAQAAAAAAAAAAAAEAESExQWFRgf/aAAgBAQABPxDY08TSuU+QU3rtKQhfEHUfS9zcPjbVkRKAr7pKC0AOWHCABLGdcJG8tfRH6tXktpT2ZBezN7g15+/JhrygrVN+QImVCTvZ6r8IqtN/I9au62448Kyvif/Z",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/06-空山月渡/thumb-480.avif",
+              "format": "avif",
+              "bytes": 33739
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/06-空山月渡/thumb-768.avif",
+              "format": "avif",
+              "bytes": 96597
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 172041
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/06-空山月渡/thumb-480.webp",
+              "format": "webp",
+              "bytes": 42970
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/06-空山月渡/thumb-768.webp",
+              "format": "webp",
+              "bytes": 134412
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 263416
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/06-空山月渡/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 53455
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/06-空山月渡/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 153712
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 285276
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/06-空山月渡/detail-960.avif",
+              "format": "avif",
+              "bytes": 150698
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/detail-1024.avif",
+              "format": "avif",
+              "bytes": 172041
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/06-空山月渡/detail-960.webp",
+              "format": "webp",
+              "bytes": 213828
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/detail-1024.webp",
+              "format": "webp",
+              "bytes": 263416
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/06-空山月渡/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 247478
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/06-空山月渡/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 285276
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-07-芦洲候雪",
+      "slug": "07-芦洲候雪",
+      "source": "07-芦洲候雪.png",
+      "sourceHash": "901a3d782560c126d3d94875cdcfc368ed9122eff3ba8d6efe29bc00d017743e",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：芦洲候雪",
+      "caption": "芦洲候雪",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIDAAT/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAePUGSsSjipmoMI2XSZMxrH/xAAcEAADAAMAAwAAAAAAAAAAAAAAARECEBIgITH/2gAIAQEAAQUC8YTSQ1HYfTkg1rqDzPbFiMlOBYQ//8QAFhEBAQEAAAAAAAAAAAAAAAAAEBEA/9oACAEDAQE/ASM3/8QAFBEBAAAAAAAAAAAAAAAAAAAAIP/aAAgBAgEBPwFf/8QAFhABAQEAAAAAAAAAAAAAAAAAMQAw/9oACAEBAAY/As3Jmb//xAAeEAEAAgIDAAMAAAAAAAAAAAABABEhMUFRYYGR4f/aAAgBAQABPyFt3C+WVDcAqOWoCpjiWYDMxS58lFtm+hLNN1Ua7uddfMcNRcMuMejFLlO5QfsCNw3o+4dDNiP/2gAMAwEAAgADAAAAEMr+xtT/AP/EABkRAQEAAwEAAAAAAAAAAAAAAAEAEBEhMf/aAAgBAwEBPxBwx5Ksbe3/xAAXEQEBAQEAAAAAAAAAAAAAAAABABAx/9oACAECAQE/EMG7AS3/xAAfEAEAAwABBQEBAAAAAAAAAAABABEhMUFRYXGBkcH/2gAIAQEAAT8QKaF6tRLBzgZY5neiMN+yDqzC6sD7BvhT8iAQrKJaXqHpAvkORy/DFscXQaqLSsViNbH4rO2bcUEovrhlrVWdmMlaLxcuQGHIJe67hFBod5LX8gC2jkBIK+n8iWeBsYOD+XP/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/07-芦洲候雪/thumb-480.avif",
+              "format": "avif",
+              "bytes": 43952
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/07-芦洲候雪/thumb-768.avif",
+              "format": "avif",
+              "bytes": 111550
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 187980
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/07-芦洲候雪/thumb-480.webp",
+              "format": "webp",
+              "bytes": 64692
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/07-芦洲候雪/thumb-768.webp",
+              "format": "webp",
+              "bytes": 167396
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 299932
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/07-芦洲候雪/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 72174
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/07-芦洲候雪/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 187420
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 329484
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/07-芦洲候雪/detail-960.avif",
+              "format": "avif",
+              "bytes": 166779
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/detail-1024.avif",
+              "format": "avif",
+              "bytes": 187980
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/07-芦洲候雪/detail-960.webp",
+              "format": "webp",
+              "bytes": 252828
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/detail-1024.webp",
+              "format": "webp",
+              "bytes": 299932
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/07-芦洲候雪/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 289508
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/07-芦洲候雪/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 329484
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-08-石桥观雨",
+      "slug": "08-石桥观雨",
+      "source": "08-石桥观雨.png",
+      "sourceHash": "2de0ebcab75b2f17ad79df380b7f56697a36c5ece053632833b28aec9f7536f4",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：石桥观雨",
+      "caption": "石桥观雨",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/2gAMAwEAAhADEAAAAee5uEo2UrLMbyNSVOdy1x0//8QAHRAAAgMAAgMAAAAAAAAAAAAAAAECERIQIRMxQf/aAAgBAQABBQJUePqFosjGxRrh9Fai6R6LZZq2fUzJkRlo1wj/xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAEDAQE/AV//xAAUEQEAAAAAAAAAAAAAAAAAAAAg/9oACAECAQE/AV//xAAaEAACAgMAAAAAAAAAAAAAAAABEAAhESAx/9oACAEBAAY/ArmQWSZ2UsHXjrSlS//EACAQAQACAQQCAwAAAAAAAAAAAAEAESFBUWFxMYGRwdH/2gAIAQEAAT8hs+zCmLeJ2+5fackR1s5gaouI/ESOKADHFSzwI2ZgBt0jkOqW7vuDBNZbRwaiLhrEfOfEGAUvcG8wJ//aAAwDAQACAAMAAAAQkMSQ6o//xAAXEQADAQAAAAAAAAAAAAAAAAAAAREQ/9oACAEDAQE/ECsmNip//8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oACAECAQE/EEVUa//EAB4QAQACAwADAQEAAAAAAAAAAAEAESExQVFhcYGR/9oACAEBAAE/EApdvVmCCAEKVWP7Geb4b3/Io1RPUHJo8ct8x+jPBQhEevkugq+KJtWtmz5AdxoFtRBhHykpsLcjWSZfqaDr8gtUu19ZiBQq65hIe1LNotKZzKbkwhljNWvcRtbYNJzatQ1Zb8ivtn//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/08-石桥观雨/thumb-480.avif",
+              "format": "avif",
+              "bytes": 44324
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/08-石桥观雨/thumb-768.avif",
+              "format": "avif",
+              "bytes": 114509
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 192618
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/08-石桥观雨/thumb-480.webp",
+              "format": "webp",
+              "bytes": 65520
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/08-石桥观雨/thumb-768.webp",
+              "format": "webp",
+              "bytes": 171880
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 309302
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/08-石桥观雨/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 71036
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/08-石桥观雨/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 188453
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 333330
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/08-石桥观雨/detail-960.avif",
+              "format": "avif",
+              "bytes": 170752
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/detail-1024.avif",
+              "format": "avif",
+              "bytes": 192618
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/08-石桥观雨/detail-960.webp",
+              "format": "webp",
+              "bytes": 261896
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/detail-1024.webp",
+              "format": "webp",
+              "bytes": 309302
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/08-石桥观雨/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 291999
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/08-石桥观雨/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 333330
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-09-苔岸独舟",
+      "slug": "09-苔岸独舟",
+      "source": "09-苔岸独舟.png",
+      "sourceHash": "fdbdcdc1f3f5518eaa9b7162e5fadcc4ee7aa80def8a7fc98b670870d963b2b5",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：苔岸独舟",
+      "caption": "苔岸独舟",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAQIDBAD/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgAD/9oADAMBAAIQAxAAAAHHVdHN0RCDGseZ0SpN01YGYDqn/8QAGxAAAgMBAQEAAAAAAAAAAAAAAAECEBEhMUH/2gAIAQEAAQUCSItasxyYjkopJDYhEtpGkeny9PBusP/EABYRAAMAAAAAAAAAAAAAAAAAAAARIP/aAAgBAwEBPwEc/wD/xAAWEQADAAAAAAAAAAAAAAAAAAAAESD/2gAIAQIBAT8BFP8A/8QAHRAAAgEEAwAAAAAAAAAAAAAAABAhASAiYTFBcf/aAAgBAQAGPwKKma0pO/DJRbybcXf/xAAfEAACAwACAgMAAAAAAAAAAAAAAREhMUFRYYFxkcH/2gAIAQEAAT8hla0KCT6ZwHJKmEKuTpfSsWvc4xelaOEZyjuxRM+yZf6PeT8HhRXGhtNKDnj7Ra0Tcb8jSF2XZ2IbwTjORD//2gAMAwEAAgADAAAAEAZrYMxf/8QAGBEBAAMBAAAAAAAAAAAAAAAAAQAQESH/2gAIAQMBAT8QORbGna//xAAXEQEAAwAAAAAAAAAAAAAAAAABABAR/9oACAECAQE/EF2BJlFf/8QAIhABAAICAgIBBQAAAAAAAAAAAQARIWExQVGBkXGxwdHx/9oACAEBAAE/EKAGC4vFR1tOKardwU3GrG7X3BUhxp/cTToTB9JXYD0PESB+UYKx1GCoEDaniEckrnUqynG0cAoUzeIUutoMVRb5gafNkTrySuqB5CrN7i4JtP6RSppqpeiamB4iCy/bqZeh0YJTAH5lZKiOTqZbcs//2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-苔岸独舟/thumb-480.avif",
+              "format": "avif",
+              "bytes": 51213
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-苔岸独舟/thumb-768.avif",
+              "format": "avif",
+              "bytes": 133304
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 221000
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-苔岸独舟/thumb-480.webp",
+              "format": "webp",
+              "bytes": 80068
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-苔岸独舟/thumb-768.webp",
+              "format": "webp",
+              "bytes": 218080
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 389970
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/09-苔岸独舟/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 83341
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/09-苔岸独舟/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 225285
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 400508
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-苔岸独舟/detail-960.avif",
+              "format": "avif",
+              "bytes": 196090
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/detail-1024.avif",
+              "format": "avif",
+              "bytes": 221000
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-苔岸独舟/detail-960.webp",
+              "format": "webp",
+              "bytes": 328980
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/detail-1024.webp",
+              "format": "webp",
+              "bytes": 389970
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/09-苔岸独舟/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 350512
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/09-苔岸独舟/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 400508
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "image-10-远汀灯火",
+      "slug": "10-远汀灯火",
+      "source": "10-远汀灯火.png",
+      "sourceHash": "84b32f1f30f793132766e429ebb731838d619cc45619264adbe5445b9109ff10",
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "collection": "works",
+      "alt": "一水五景系列作品：远汀灯火",
+      "caption": "远汀灯火",
+      "placeholder": "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wgARCAAwACADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEAMQAAAB5brSTMsTO5sVSgbhQGn/xAAaEAADAQADAAAAAAAAAAAAAAABESAQACFB/9oACAEBAAEFAocuCFz3H1hEf//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQMBAT8BX//EABQRAQAAAAAAAAAAAAAAAAAAACD/2gAIAQIBAT8BX//EABYQAAMAAAAAAAAAAAAAAAAAACAxQP/aAAgBAQAGPwInF//EAB8QAAICAgMAAwAAAAAAAAAAAAABESFBURAxYSCR0f/aAAgBAQABPyHvJawK+F5EpX6OJsKMkaFg0VPRK0Ie92sPY6pS946Hsf38BkISP//aAAwDAQACAAMAAAAQG33JUK//xAAXEQEBAQEAAAAAAAAAAAAAAAABABAR/9oACAEDAQE/EHG7Jn//xAAWEQEBAQAAAAAAAAAAAAAAAAABECD/2gAIAQIBAT8QwM//xAAeEAEAAwEBAAIDAAAAAAAAAAABABEhMUFhcYGRof/aAAgBAQABPxAvKoVl/l7ACxgbCEB1/YdgJ8YnABW4RIw/aS/rj1io9eWMEjogC3YvLyFW7Q9g5Fm0YIh0KHNS1qFmkw/csAadtRb7CCYu9GGniSz2aZP/2Q==",
+      "variants": {
+        "thumb": {
+          "avif": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-远汀灯火/thumb-480.avif",
+              "format": "avif",
+              "bytes": 26705
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-远汀灯火/thumb-768.avif",
+              "format": "avif",
+              "bytes": 77269
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/thumb-1024.avif",
+              "format": "avif",
+              "bytes": 141040
+            }
+          ],
+          "webp": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-远汀灯火/thumb-480.webp",
+              "format": "webp",
+              "bytes": 32596
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-远汀灯火/thumb-768.webp",
+              "format": "webp",
+              "bytes": 98840
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/thumb-1024.webp",
+              "format": "webp",
+              "bytes": 192432
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 480,
+              "height": 720,
+              "src": "/media/10-远汀灯火/thumb-480.jpg",
+              "format": "jpeg",
+              "bytes": 44252
+            },
+            {
+              "width": 768,
+              "height": 1152,
+              "src": "/media/10-远汀灯火/thumb-768.jpg",
+              "format": "jpeg",
+              "bytes": 125559
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/thumb-1024.jpg",
+              "format": "jpeg",
+              "bytes": 234521
+            }
+          ]
+        },
+        "detail": {
+          "avif": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-远汀灯火/detail-960.avif",
+              "format": "avif",
+              "bytes": 123409
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/detail-1024.avif",
+              "format": "avif",
+              "bytes": 141040
+            }
+          ],
+          "webp": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-远汀灯火/detail-960.webp",
+              "format": "webp",
+              "bytes": 153164
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/detail-1024.webp",
+              "format": "webp",
+              "bytes": 192432
+            }
+          ],
+          "jpeg": [
+            {
+              "width": 960,
+              "height": 1440,
+              "src": "/media/10-远汀灯火/detail-960.jpg",
+              "format": "jpeg",
+              "bytes": 204035
+            },
+            {
+              "width": 1024,
+              "height": 1536,
+              "src": "/media/10-远汀灯火/detail-1024.jpg",
+              "format": "jpeg",
+              "bytes": 234521
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
